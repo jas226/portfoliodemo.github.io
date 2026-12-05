@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "siteUrl": "https://porfoliodeom.github.io/",
+    "calendarUrl": "",
+    "email": "jazarais@gmail.com"
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/jas226",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "...",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Discord",
+      "href": "...",
+      "icon": "discord"
+    }
+  ],
+  "posts": [],
+  "sections": [
+    {
+      "type": "hero",
+      "data": {
+        "name": "Jazarai Sturdivant",
+        "phonetic": "/ˈdʒæzːˈəˈɹeɪ/",
+        "noun": "noun",
+        "timezone": {
+          "label": "EDT",
+          "tz": "America/New_York"
+        },
+        "intro": [
+          "**Web3 Protocol Engineer | AI Systems Builder | Security Researcher**.",
+          "I write poetry and research data projects"
+        ]
+      }
+    },
+    {
+      "type": "experience",
+      "title": "Experience & Projects",
+      "data": {
+        "featured": {
+          "name": "",
+          "role": "",
+          "location": "",
+          "dateRange": "Oct 2020 – Present",
+          "link": "",
+          "body": [
+            "Contributed "
+          ]
+        },
+        "previousLabel": "Other Contributions & Experience",
+        "previous": [
+          {
+            "name": "Artist",
+            "role": "",
+            "location": "",
+            "dateRange": "",
+            "link": "",
+            "body": [
+              "Developed ..."
+            ]
+          },
+          {
+            "name": "Various Projects (C++, R, Python)",
+            "role": "student reseracher",
+            "location": "North Carolina",
+            "dateRange": "Oct 2025",
+            "body": [
+              "researched...."
+            ]
+          },
+          {
+            "name": "",
+            "role": "Educator",
+            "location": "North Carolina and New York",
+            "dateRange": "Jan 2015 – Present",
+            "body": [
+              "rs."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "techStack",
+      "title": "Technical Skills",
+      "data": {
+        "categories": [
+          {
+            "name": "Languages",
+            "skills": [
+              {
+                "name": "Python",
+                "slug": "python"
+              },
+              {
+                "name": "C+++",
+                "slug": "c++"
+              }
+            ]
+          },
+          {
+            "name": "Frontend",
+            "skills": [
+              {
+                "name": "HTML",
+                "slug": "html5"
+              }
+            ]
+          },
+          {
+            "name": "Backend",
+            "skills": [
+              {
+                "name": "Node.js",
+                "slug": "nodedotjs"
+              },
+              {
+                "name": "Django",
+                "slug": "django"
+              }
+            ]
+          },
+          {
+            "name": "Databases",
+            "skills": [
+              {
+                "name": "PostgreSQL",
+                "slug": "postgresql"
+              },
+              {
+                "name": "MongoDB",
+                "slug": "mongodb"
+              },
+              {
+                "name": "MySQL",
+                "slug": "mysql"
+              },
+              {
+                "name": "SQLite",
+                "slug": "sqlite"
+              }
+            ]
+          },
+          {
+            "name": "DevOps & Infra",
+            "skills": [
+              {
+                "name": "Linux",
+                "slug": "linux"
+              },
+              {
+                "name": "Git",
+                "slug": "git"
+              },
+              {
+                "name": "GitHub",
+                "slug": "github"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "experience",
+      "title": "My Experience",
+      "data": {
+        "previous": [
+          {
+            "name": "Flow Sentinel",
+            "role": "Autonomous DeFi Yield Protocol",
+            "dateRange": "Live Product",
+            "link": "https://flow-sentinel.netlify.app",
+            "secondaryLink": {
+              "url": "https://flow.com/post/from-the-himalayas-to-rebuilding-trust-in-defi-the-story-behind-flow-sentinel",
+              "label": "Flow Official Blog"
+            },
+            "body": [
+              "Built and deployed an autonomous DeFi yield protocol on Flow blockchain enabling self-managed vaults with liquid staking, yield farming, and arbitrage strategies.",
+              "Engineered a 4-layer MEV protection framework combining commit-reveal execution, VRF-randomized delays, price-deviation guards, and execution-queue randomization.",
+              "Authored 9 production-grade Cadence smart contracts with secure vault architecture, oracle-integrated analytics, and dual wallet support (Flow Wallet & MetaMask).",
+              "Selected for the Flow Grant DAO on DoraHacks, securing $300 in funding (10,000 $FLOW) from Flow Blockchain to develop the protocol into a production-ready decentralized application.",
+              "Featured in Flow Blockchain's Official Blog: [From the Himalayas to Rebuilding Trust in DeFi: The Story Behind Flow Sentinel](https://flow.com/post/from-the-himalayas-to-rebuilding-trust-in-defi-the-story-behind-flow-sentinel)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "youtube",
+      "title": "My YouTube Channel",
+      "data": {
+        "image": "...",
+        "logo": "...",
+        "name": "...",
+        "url": "...",
+        "tagline": "...",
+        "community": {
+          "url": "...",
+          "count": "Join",
+          "text": "Discord"
+        },
+        "videos": [
+          {
+            "title": "...",
+            "url": "..."
+          }
+        ],
+        "footerLink": {
+          "url": "...",
+          "label": "Visit Channel"
+        }
+      }
+    },
+    {
+      "type": "github",
+      "title": "GitHub Activity",
+      "data": {
+        "username": "jas226"
+      }
+    },
+    {
+      "type": "expandableCard",
+      "title": "Hackathons & Grants",
+      "data": {
+        "heading": "Awards and Achievements",
+        "collapsedHeight": "max-h-48",
+        "body": [
+          {
+            "list": [
+              "..."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "education",
+      "title": "Education",
+      "data": {
+        "items": [
+          {
+            "title": "A university in North Carolina",
+            "logo": "/logo/image.png",
+            "role": "Masters of Science in Informatics and Analytics",
+            "body": [
+              "2020 – 2021"
+            ]
+          },
+          {
+            "title": "A university in New York",
+            "logo": "/logo/image.png",
+            "role": "Masters of Arts Secondary Education",
+            "body": [
+              "2013 – 2015"
+            ]
+          },
+          {
+            "title": "A university in Virginia",
+            "logo": "/logo/image.png",
+            "role": "Bachelor of Science",
+            "body": [
+              "2009 – 2013"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "contact",
+      "title": "Get in Touch",
+      "data": {
+        "heading": "Let's build something together",
+        "subheading": "open to opportunities, collaborations, and good conversations.",
+        "ctas": [
+          {
+            "label": "Email me",
+            "href": "mailto:jazarais@gmail.com",
+            "icon": "mail",
+            "primary": true
+          }
+        ],
+        "socialsLabel": "Find me on"
+      }
+    }
+  ]
+}
